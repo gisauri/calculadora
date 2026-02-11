@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>CALCULADORA DE PRESTAMOS</title>
+</head>
+
+<body class="bg-primary">
+
+    <div class="d-flex justify-content-center align-items-center vh-100">
+        <div class="card" style="width: 500px; text-align: center;">
+            <div class="card-body">
+                <i class="bi bi-cash-coin" style="font-size: 50px; color: rgb(68, 168, 73);"></i>
+                <p style="font-size: 25px;">Calculadora de Prestamos</p>
+                <input type="text" id="monto" class="form-control mb-3 mt-5" placeholder="Digite el monto">
+                <input type="number" id="tasa" class="form-control mb-3" min="0" max="100" step="1" placeholder="Digite la tasa de interes anual">
+                <input type="number" id="tiempo" class="form-control mb-3" min="0" max="100" step="1" placeholder="Digite el tiempo en meses">
+                <button onclick="calcularPrestamo()" class="btn btn-primary mb-5" style="width: 462px;">
+                    Calcular
+                </button>
+                <div id="liveAlertPlaceholder"></div>
+            </div>
+        </div>
+    </div>
+    <div>
+        <p style="color: beige; text-align: center; margin-top: -70px;" class="mb-5">Diseñado por Gisauri Abreu Pérez</p>
+    </div>
+    
+    
+    <script src="java.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous">
+    </script>
+</body>
+
+</html>
